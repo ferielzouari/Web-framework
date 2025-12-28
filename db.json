@@ -1,0 +1,56 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "21POS - Point of Sale Management",
+      "description": "Mobile and web application for sales and inventory management.",
+      "techStack": [
+        "React",
+        "Node.js",
+        "MySQL"
+      ],
+      "githubUrl": "https://github.com/your-account/21pos",
+      "liveUrl": "https://21pos.tn",
+      "status": "online"
+    },
+    {
+      "id": 2,
+      "title": "3D Architecture Portfolio",
+      "description": "3D visualization of facades and interiors for real estate clients.",
+      "techStack": [
+        "React",
+        "Three.js"
+      ],
+      "githubUrl": "https://github.com/your-account/archi-3d",
+      "liveUrl": null,
+      "status": "in-progress"
+    }
+  ],
+  "formSubmissions": [
+    {
+      "id": "5ed8",
+      "nom": "Islem Zayen",
+      "email": "zayenislem@gmail.com",
+      "message": "hello123456789",
+      "priorité": "moyenne",
+      "createdAt": "2025-12-16T15:41:18.012Z",
+      "status": "in-progress"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@admin.com",
+      "password": "123",
+      "name": "Admin 21C",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "email": "user@21c-digital.com",
+      "password": "user123",
+      "name": "User 21C",
+      "role": "user"
+    }
+  ]
+}
